@@ -64,4 +64,4 @@ DEMO_PASSWORD precisa estar definida no mesmo terminal e conter a senha do seed.
 
 ## Entrega
 
-O repositório inclui os documentos pedidos e commits reais de desenvolvimento. A URL GitHub ainda precisa ser criada/publicada e conferida antes de ser enviada à atividade. Nenhuma URL foi inventada. A inspeção visual no navegador permanece pendente.
+Repositório publicado no GitHub para entrega da atividade. O histórico anterior de desenvolvimento está preservado em historico.bundle. A inspeção visual da aplicação em execução permanece pendente.
