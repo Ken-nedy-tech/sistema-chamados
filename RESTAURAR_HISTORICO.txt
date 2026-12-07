@@ -1,0 +1,2 @@
+Para restaurar o histórico em uma pasta separada:
+git clone historico.bundle projeto-com-historico
